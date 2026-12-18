@@ -6,7 +6,12 @@
 
 ## 🇬🇧 English
 
-I am building my career in data, with a focus on **databases** (modeling and SQL), the **five pillars of data science** (collection, cleaning, modeling, visualization and deployment) and **BI**. In 2026 I completed the **17 Kaggle Learn courses** and applied them in **Kaggle competitions**, reaching **1st place in 3 of them**.
+I have been programming since 2020 and I am building my career in data, with a focus on **databases** (modeling and SQL), the **five pillars of data science** (collection, cleaning, modeling, visualization and deployment) and **BI**. In 2026 I completed the **17 Kaggle Learn courses** and applied them in **Kaggle competitions**, reaching **1st place in 3 of them**.
+
+### 🎓 Background
+
+- **Systems Analysis and Development (ADS)**, bachelor-level degree at UNESA (2023 – 2025).
+- **Technical high school** at Colégio Cotemig (2020 – 2022), with a technical course in networks and computer architecture, where I learned several programming languages. Twice recognized in the school award "The Best of the Class".
 
 ### 🧭 What I am deepening
 
@@ -37,13 +42,19 @@ I am building my career in data, with a focus on **databases** (modeling and SQL
 
 ### 🔗 Find me
 
+- LinkedIn: [gabriel-castro-ramos](https://www.linkedin.com/in/gabriel-castro-ramos/)
 - Kaggle: [gabrielcastroramos](https://www.kaggle.com/gabrielcastroramos)
 
 ---
 
 ## 🇧🇷 Português
 
-Estou construindo minha carreira em dados, com foco em **bancos de dados** (modelagem e SQL), nos **cinco pilares da ciência de dados** (coleta, limpeza, modelagem, visualização e implantação) e em **BI**. Em 2026 concluí os **17 cursos do Kaggle Learn** e apliquei o conteúdo em **competições do Kaggle**, alcançando o **1º lugar em 3 delas**.
+Programo desde 2020 e estou construindo minha carreira em dados, com foco em **bancos de dados** (modelagem e SQL), nos **cinco pilares da ciência de dados** (coleta, limpeza, modelagem, visualização e implantação) e em **BI**. Em 2026 concluí os **17 cursos do Kaggle Learn** e apliquei o conteúdo em **competições do Kaggle**, alcançando o **1º lugar em 3 delas**.
+
+### 🎓 Formação
+
+- **Análise e Desenvolvimento de Sistemas (ADS)**, graduação na UNESA (2023 – 2025).
+- **Ensino Médio Profissionalizante** no Colégio Cotemig (2020 – 2022), com curso técnico em redes e arquitetura de computadores, onde aprendi diversas linguagens de programação. Reconhecido duas vezes na premiação "The Best of the Class" da instituição.
 
 ### 🧭 O que estou aprofundando
 
@@ -74,4 +85,5 @@ Estou construindo minha carreira em dados, com foco em **bancos de dados** (mode
 
 ### 🔗 Onde me encontrar
 
+- LinkedIn: [gabriel-castro-ramos](https://www.linkedin.com/in/gabriel-castro-ramos/)
 - Kaggle: [gabrielcastroramos](https://www.kaggle.com/gabrielcastroramos)
