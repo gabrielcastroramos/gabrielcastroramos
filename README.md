@@ -44,6 +44,7 @@ I have been programming since 2020 and I am building my career in data, with a f
 
 - LinkedIn: [gabriel-castro-ramos](https://www.linkedin.com/in/gabriel-castro-ramos/)
 - Kaggle: [gabrielcastroramos](https://www.kaggle.com/gabrielcastroramos)
+- Write-up on Kaggle (PT-BR and EN): [What I learned by completing every Kaggle Learn course](https://kaggle.com/writeups/gabrielcastroramos/o-que-aprendi-ao-zerar-os-cursos-do-kaggle-learn)
 
 ---
 
@@ -87,3 +88,4 @@ Programo desde 2020 e estou construindo minha carreira em dados, com foco em **b
 
 - LinkedIn: [gabriel-castro-ramos](https://www.linkedin.com/in/gabriel-castro-ramos/)
 - Kaggle: [gabrielcastroramos](https://www.kaggle.com/gabrielcastroramos)
+- Writeup no Kaggle (PT-BR e inglês): [O que aprendi ao concluir todos os cursos do Kaggle Learn](https://kaggle.com/writeups/gabrielcastroramos/o-que-aprendi-ao-zerar-os-cursos-do-kaggle-learn)
